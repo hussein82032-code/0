@@ -1,0 +1,12 @@
+{
+  "name": "dz-mc-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node bot.mjs"
+  },
+  "dependencies": {
+    "discord.js": "^14.0.0",
+    "minecraft-server-util": "^5.6.0"
+  }
+}
